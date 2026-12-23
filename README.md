@@ -31,11 +31,21 @@ saude360/
   saude360/
     __init__.py
     modelos.py      # Paciente, Consulta, Exame, Medicamento
+    servicos.py     # AgendaUBS (agenda do posto) e FilaUPA (fila por risco)
   tests/
     test_modelos.py
+    test_servicos.py
   README.md
   PLANO.md
 ```
+
+## O que já funciona
+
+- **UBS:** agenda de consultas que recusa choque de horário do profissional,
+  com cancelamento e lista de consultas do dia.
+- **UPA:** registro de chegada, classificação de risco por cores
+  (vermelho, laranja, amarelo, verde, azul) e fila automática por
+  gravidade e ordem de chegada, com chamada e registro de desfecho.
 
 ## Próximos passos
 

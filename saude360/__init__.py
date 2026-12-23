@@ -11,6 +11,8 @@ from .modelos import (
     UnidadeSaude,
 )
 
+from .servicos import AgendaUBS, FilaUPA
+
 __all__ = [
     "Paciente",
     "Consulta",
@@ -20,5 +22,7 @@ __all__ = [
     "TipoUnidade",
     "Atendimento",
     "ClassificacaoRisco",
+    "AgendaUBS",
+    "FilaUPA",
 ]
-__version__ = "0.1.0"
+__version__ = "0.2.0"

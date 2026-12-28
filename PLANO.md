@@ -4,13 +4,14 @@
 - [x] Estrutura do projeto em Python
 - [x] Modelos iniciais: Paciente, Consulta, Exame, Medicamento
 - [x] Primeiro uso definido: posto de saúde (UBS) e UPA, com o paciente no centro
-- [ ] Fluxo da UBS: cadastro, agendamento, consulta, retorno e exames
-- [ ] Fluxo da UPA: acolhimento, classificação de risco, fila por prioridade e atendimento
-- [ ] Criar conta no GitHub e publicar como open source (licença MIT ou Apache 2.0)
+- [x] Fluxo da UBS: agendamento sem choque de horário e consultas do dia (cadastro e retorno seguem na fase 2)
+- [x] Fluxo da UPA: chegada, classificação de risco por cores, fila por prioridade, chamada e desfecho
+- [x] Criar conta no GitHub e publicar como open source (licença MIT) — https://github.com/eliane-saude360/saude360
 
 ## Fase 2 — Primeira versão utilizável
 - [ ] Cadastro e login do paciente
-- [ ] Tela inicial simples: próximas consultas, medicamentos de hoje, exames recentes
+- [x] Resumo do paciente (base da tela inicial): próximas consultas, medicamentos de hoje, exames recentes
+- [ ] Tela inicial simples para o paciente usar no celular ou computador
 - [ ] Lembretes de medicamento e consulta
 - [ ] Banco de dados (começar com SQLite, evoluir para PostgreSQL)
 
@@ -25,6 +26,6 @@
 - [ ] No futuro, avaliar programas de apoio a projetos open source
 
 ## Perguntas para decidir com a Eliane
-1. Quem é o primeiro usuário do Saude360?
+1. ~~Quem é o primeiro usuário do Saude360?~~ Posto de saúde (UBS) e UPA, com o paciente no centro.
 2. O foco inicial é lembrete de remédio, consultas, exames ou prontuário completo?
 3. Vai funcionar no celular, no computador ou nos dois?

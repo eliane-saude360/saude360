@@ -32,9 +32,11 @@ saude360/
     __init__.py
     modelos.py      # Paciente, Consulta, Exame, Medicamento
     servicos.py     # AgendaUBS (agenda do posto) e FilaUPA (fila por risco)
+    painel.py       # resumo do paciente: consultas, remédios do dia, exames
   tests/
     test_modelos.py
     test_servicos.py
+    test_painel.py
   README.md
   PLANO.md
 ```
@@ -46,6 +48,8 @@ saude360/
 - **UPA:** registro de chegada, classificação de risco por cores
   (vermelho, laranja, amarelo, verde, azul) e fila automática por
   gravidade e ordem de chegada, com chamada e registro de desfecho.
+- **Painel do paciente:** próximas consultas, medicamentos do dia em
+  ordem de horário e exames recentes, em um resumo só.
 
 ## Próximos passos
 
